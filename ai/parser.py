@@ -1,7 +1,7 @@
 import json
 import ollama
 
-from config import AI_MODEL
+from constants import AI_MODEL
 from ai.prompts import SYSTEM_PROMPT
 
 

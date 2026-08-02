@@ -1,7 +1,7 @@
 import pyttsx3
 import speech_recognition as sr
 
-from config import (
+from constants import (
     VOICE_RATE,
     VOICE_VOLUME,
     LISTEN_TIMEOUT,

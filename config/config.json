@@ -1,0 +1,18 @@
+{
+    "assistant_name": "Jarvis",
+    "user_name": "Rams",
+    "auto_start": true,
+    "first_run": false,
+    "mode": "WAKE",
+    "conversation_timeout": 20,
+    "theme": "dark",
+    "startup": {
+        "auto_start": false,
+        "start_minimized": false,
+        "voice_activation": true,
+        "floating_widget": false
+    },
+    "automation": {
+        "level": "CONFIRM"
+    }
+}

@@ -1,0 +1,18 @@
+from enum import Enum
+
+
+class AssistantState(Enum):
+
+    SLEEPING = "SLEEPING"
+
+    WAITING_FOR_WAKE_WORD = "WAITING_FOR_WAKE_WORD"
+
+    LISTENING = "LISTENING"
+
+    THINKING = "THINKING"
+
+    EXECUTING = "EXECUTING"
+
+    SPEAKING = "SPEAKING"
+
+    SHUTDOWN = "SHUTDOWN"
