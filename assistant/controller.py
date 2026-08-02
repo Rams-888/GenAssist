@@ -1,7 +1,3 @@
-from unittest import result
-
-from click import command
-
 from constants import WELCOME_MESSAGE, EXIT_MESSAGE
 
 from voice.speech import speak, listen
@@ -75,22 +71,17 @@ class AssistantController:
 
         # Execute
 
-        results = self.brain.think(data)
- 
-        print(results)
+        result = self.brain.think(data)
 
-        success = all(result["success"] for result in results)
+        print(result)
 
-        if success:
+        if result.get("success"):
 
-            speak(self.response.success())
-
-            self.conversation.refresh()
+         speak(result.get("message"))
 
         else:
 
-            speak(self.response.failure())
-
+         speak(result.get("message"))
         return True
 
     # ----------------------------------------------------

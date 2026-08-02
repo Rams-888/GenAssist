@@ -89,6 +89,20 @@ class ToolDispatcher:
                     "open_website",
                     url=url
                 )
+                # -------------------------
+        # VISION
+        # -------------------------
+
+        elif intent == "VISION_QUESTION":
+
+            question = parameters.get("question")
+
+            if question:
+
+                return self.manager.execute(
+                    "vision",
+                    question=question
+                )
         return {
             "success": False,
             "message": "Intent not supported.",

@@ -5,6 +5,7 @@ from tools.browser.google_search import GoogleSearchTool
 from tools.browser.youtube_search import YouTubeSearchTool
 from tools.input.mouse_tool import MouseTool
 from tools.input.keyboard_tool import KeyboardTool
+from tools.vision.vision_tool import VisionTool
 
 
 def register_all_tools(tool_manager):
@@ -17,3 +18,4 @@ def register_all_tools(tool_manager):
     tool_manager.register_tool(YouTubeSearchTool())
     tool_manager.register_tool(MouseTool())
     tool_manager.register_tool(KeyboardTool())
+    tool_manager.register_tool(VisionTool())

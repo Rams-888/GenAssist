@@ -17,4 +17,20 @@ class Executor:
 
             results.append(result)
 
-        return results
+        # ----------------------------
+        # Single Step Plan
+        # ----------------------------
+
+        if len(results) == 1:
+
+            return results[0]
+
+        # ----------------------------
+        # Multi Step Plan
+        # ----------------------------
+
+        return {
+            "success": True,
+            "message": "Plan executed successfully.",
+            "data": results
+        }

@@ -162,6 +162,42 @@ User: Open Steam
     }
 }
 
+User: What is on my screen?
+
+{
+    "intent":"VISION_QUESTION",
+    "parameters":{
+        "question":"What is on my screen?"
+    }
+}
+
+User: Read the text on my screen.
+
+{
+    "intent":"VISION_QUESTION",
+    "parameters":{
+        "question":"Read the text on my screen."
+    }
+}
+
+User: What application is open?
+
+{
+    "intent":"VISION_QUESTION",
+    "parameters":{
+        "question":"What application is open?"
+    }
+}
+
+User: Can you see an error?
+
+{
+    "intent":"VISION_QUESTION",
+    "parameters":{
+        "question":"Can you see an error?"
+    }
+}
+
 User: Close Chrome
 
 {
